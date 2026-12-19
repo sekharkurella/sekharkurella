@@ -11,4 +11,4 @@ I've spent 20 years in performance engineering, testing, SRE and DevOps for bank
 - **AI for operations:** using AI and automation to reduce toil
 
 ### Find me
-[Website](https://sekharkurella.github.io/BasicHTMLWebSite/) · [LinkedIn](https://www.linkedin.com/in/shekharkurella)
+[Website](https://www.shekharkurella.com) · [LinkedIn](https://www.linkedin.com/in/shekharkurella)
